@@ -48,7 +48,7 @@ To contribute to this project the following tooling is required:
 - [Visual Studio Code](https://code.visualstudio.com/download)
   - [Bicep extension for Visual Studio Code](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-bicep)
 
-![Bicep Logo](media/bicep-vs-code.png)
+![Bicep Logo](https://github.com/Azure/ALZ-Bicep/wiki/media/bicep-vs-code.png)
 
 ### Recommended Tooling
 
@@ -119,7 +119,7 @@ The below guidelines should be adhered to whilst contributing to this projects B
 
 For all Bicep files created as part of this project they will follow the structure pattern of being grouped by element type, this is shown in the image below:
 
-![Bicep File Structure By Element Type Image](media/bicep-structure.png)
+![Bicep File Structure By Element Type Image](https://github.com/Azure/ALZ-Bicep/wiki/media/bicep-structure.png)
 
 > Parameters, Variables, Resources, Modules & Outputs are all types of elements.
 
