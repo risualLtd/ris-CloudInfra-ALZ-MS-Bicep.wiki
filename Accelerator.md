@@ -129,7 +129,7 @@ Branching strategies offer the ability to manage and organize changes to a codeb
 
 For this framework, we recommend utilizing the [GitHub Flow branching strategy](https://github.com/Azure/ALZ-Bicep/wiki/media/alz-bicep-accelerator-branching-strategy-diagram.png) which is a lightweight, branch-based workflow.
 
-![GitHub Flow Branching Strategy Diagram](media/alz-bicep-accelerator-branching-strategy-diagram.png)
+![GitHub Flow Branching Strategy Diagram](https://github.com/Azure/ALZ-Bicep/wiki/media/alz-bicep-accelerator-branching-strategy-diagram.png)
 
 As part of the framework, we include two PR workflows. The pipelines will perform the following tasks:
 
