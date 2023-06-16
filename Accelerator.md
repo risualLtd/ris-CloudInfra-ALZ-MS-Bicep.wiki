@@ -19,7 +19,7 @@ The ALZ Bicep Accelerator framework was developed to provide end-users with the 
 - Offers branching strategy guidance and pull request pipelines for linting the repository as well as validating any existing custom and/or modified Bicep modules
 Accelerator Directory Tree:
 
-![Accelerator Directory Tree](media/alz-bicep-accelerator-tree-output.png)
+![Accelerator Directory Tree](https://github.com/Azure/ALZ-Bicep/wiki/media/alz-bicep-accelerator-tree-output.png)
 
 ### Overview of Included ALZ Deployment Pipelines
 
