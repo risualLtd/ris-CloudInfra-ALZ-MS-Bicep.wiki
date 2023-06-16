@@ -127,7 +127,7 @@ In order to setup the Accelerator framework with the production ready pipelines,
 
 Branching strategies offer the ability to manage and organize changes to a codebase, reduce errors, improve collaboration, and support best practices such as testing, continuous integration and deployment, and release management.
 
-For this framework, we recommend utilizing the [GitHub Flow branching strategy](https://github.com/Azure/ALZ-Bicep/wiki/media/alz-bicep-accelerator-branching-strategy-diagram.png) which is a lightweight, branch-based workflow.
+For this framework, we recommend utilizing the [GitHub Flow branching strategy](https://docs.github.com/en/get-started/quickstart/github-flow) which is a lightweight, branch-based workflow.
 
 ![GitHub Flow Branching Strategy Diagram](https://github.com/Azure/ALZ-Bicep/wiki/media/alz-bicep-accelerator-branching-strategy-diagram.png)
 
