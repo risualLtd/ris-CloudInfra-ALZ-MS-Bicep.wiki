@@ -2,7 +2,7 @@
 ## Azure Landing Zones Bicep Repo - Wiki
 <!-- markdownlint-restore -->
 
-![Bicep Logo](media/bicep-logo.png)
+![Bicep Logo](docs/wiki/media/bicep-logo.png)
 
 Welcome to the wiki of the Azure Landing Zones Bicep repo. This repo contains the Azure Landing Zone Bicep modules that help you create and implement the [Azure Landing Zone Conceptual Architecture](https://learn.microsoft.com/azure/cloud-adoption-framework/ready/landing-zone/#azure-landing-zone-conceptual-architecture) in a modular approach.
 
