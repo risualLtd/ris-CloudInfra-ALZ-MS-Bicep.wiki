@@ -32,7 +32,7 @@ On either the [Policy](https://www.azadvertizer.net/azpolicyadvertizer_all.html#
 
 AzAdvertizer also updates once per day!
 
-![AzAdvertizer ALZ Integration Slide](media/alzPolicyAzAdvertizer.png)
+![AzAdvertizer ALZ Integration Slide](https://github.com/Azure/ALZ-Bicep/wiki/media/alzPolicyAzAdvertizer.png)
 
 ## How do the `lib` folders in the `ALZ-Bicep` Azure Policy modules stay up-to-date?
 
@@ -52,17 +52,17 @@ We will explain this process further below in a series of diagrams:
 
 > A [Code Tour](https://github.com/Azure/ALZ-Bicep/wiki/CodeTour) for this process can also be found [here](https://github.com/Azure/ALZ-Bicep/blob/main/.vscode/tours/upstreamPolicyUpdateProcess.tour)
 
-![ALZ-Bicep Policy Update Step 1](media/alzBicepPolicyUpdate1.PNG)
+![ALZ-Bicep Policy Update Step 1](https://github.com/Azure/ALZ-Bicep/wiki/media/alzBicepPolicyUpdate1.PNG)
 
-![ALZ-Bicep Policy Update Step 2](media/alzBicepPolicyUpdate2.PNG)
+![ALZ-Bicep Policy Update Step 2](https://github.com/Azure/ALZ-Bicep/wiki/media/alzBicepPolicyUpdate2.PNG)
 
-![ALZ-Bicep Policy Update Step 3](media/alzBicepPolicyUpdate3.PNG)
+![ALZ-Bicep Policy Update Step 3](https://github.com/Azure/ALZ-Bicep/wiki/media/alzBicepPolicyUpdate3.PNG)
 
-![ALZ-Bicep Policy Update Step 4](media/alzBicepPolicyUpdate4.PNG)
+![ALZ-Bicep Policy Update Step 4](https://github.com/Azure/ALZ-Bicep/wiki/media/alzBicepPolicyUpdate4.PNG)
 
-![ALZ-Bicep Policy Update Step 5](media/alzBicepPolicyUpdate5.PNG)
+![ALZ-Bicep Policy Update Step 5](https://github.com/Azure/ALZ-Bicep/wiki/media/alzBicepPolicyUpdate5.PNG)
 
-![ALZ-Bicep Policy Update Step 6](media/alzBicepPolicyUpdate6.PNG)
+![ALZ-Bicep Policy Update Step 6](https://github.com/Azure/ALZ-Bicep/wiki/media/alzBicepPolicyUpdate6.PNG)
 
 ## How do we add a custom Azure Policy definition or initiative?
 
@@ -91,12 +91,12 @@ To carry out the instructions in the scenario the operator will require Resource
 - Open Policy
 - Go to Definitions and in Search find the ALZ custom policy.
 
-  ![alz-custom-policy-def-search](media/alz-update-to-builtin-01.png)
+  ![alz-custom-policy-def-search](https://github.com/Azure/ALZ-Bicep/wiki/media/alz-update-to-builtin-01.png)
 
 - Click on the hyperlink for the policy definition
 - To determine if the policy is assigned at any scope in the ALZ management group structure start by getting the policy definition ID
 
-  ![alz-custom-policy-def-name](media/alz-determine-policy-assign-01.png)
+  ![alz-custom-policy-def-name](https://github.com/Azure/ALZ-Bicep/wiki/media/alz-determine-policy-assign-01.png)
 
 - Since there is no easy way to get the various scopes a policy is assigned to, go to Azure Resource Graph Explorer
 - Ensure that scope for the query is Directory and then execute the following kusto query:
@@ -115,7 +115,7 @@ To carry out the instructions in the scenario the operator will require Resource
 
 - The above command will give different results depending on whether the policy is assigned or not. If the policy is not assigned, you can jump directly to the Delete Policy Definition step in the following. If the policy is assigned though you should get a result somewhat similar to what is shown below.
 
-  ![alz-custom-policy-assignments](media/alz-determine-policy-assign-02.png)
+  ![alz-custom-policy-assignments](https://github.com/Azure/ALZ-Bicep/wiki/media/alz-determine-policy-assign-02.png)
 
 - As can be seen this particular policy is assigned with only a simple Deny effect parameter at the following levels in the management group structure
   - `Contoso/contoso-landingzones/contoso-landingzones-corp`
@@ -126,7 +126,7 @@ To carry out the instructions in the scenario the operator will require Resource
 - Switch from Azure Resource Graph Explorer back to the Policy view
 - Change the scope to include the scopes determined in the previous step. and search for the relevant policy
 
-  ![alz-delete-policy-assignments](media/alz-delete-policy-assign-01.png)
+  ![alz-delete-policy-assignments](https://github.com/Azure/ALZ-Bicep/wiki/media/alz-delete-policy-assign-01.png)
 
 - For each assignment, click the ellipsis and select Delete Assignment.
 - Once all policy assignments are deleted, go to the Definitions pane, search for the definition. Once found click the ellipsis and choose Delete Policy Definition
@@ -142,12 +142,12 @@ To carry out the instructions in the scenario the operator will require Resource
 - Open Policy
 - Go to Definitions and in Search find the ALZ custom policy initiative.
 
-  ![alz-custom-initiative-def-search](media/alz-update-initiative-with-builtin-01.png)
+  ![alz-custom-initiative-def-search](https://github.com/Azure/ALZ-Bicep/wiki/media/alz-update-initiative-with-builtin-01.png)
 
 - Click on the hyperlink for the initiative definition
 - To determine where the initiative is assigned at any scope in the ALZ management group structure start by getting the initiative name
 
-  ![alz-custom-initiative-def-name](media/alz-update-initiative-with-builtin-02.png)
+  ![alz-custom-initiative-def-name](https://github.com/Azure/ALZ-Bicep/wiki/media/alz-update-initiative-with-builtin-02.png)
 
 - Since there is no easy way to get the various scopes an initiative is assigned to, got Azure Resource Graph Explorer
 - Ensure that scope for the query is Directory and then execute the following kusto query:
@@ -166,7 +166,7 @@ To carry out the instructions in the scenario the operator will require Resource
 
 - The above command will give a result similar to what is shown below
 
-  ![alz-custom-initiative-assignments](media/alz-update-initiative-with-builtin-03.png)
+  ![alz-custom-initiative-assignments](https://github.com/Azure/ALZ-Bicep/wiki/media/alz-update-initiative-with-builtin-03.png)
 
 - As can be seen this particular initiative is assigned with only a single parameter at the following levels in the management group structure
   - `Contoso/`
@@ -177,12 +177,12 @@ that the provided example has a simple parameter set. If more complex parameters
 - Switch from Azure Resource Graph Explorer back to the Policy view
 - Change the scope to include the scope described above, and search for the relevant initiative
 
-  ![alz-delete-initiative-assignments](media/alz-update-initiative-with-builtin-04.png)
+  ![alz-delete-initiative-assignments](https://github.com/Azure/ALZ-Bicep/wiki/media/alz-update-initiative-with-builtin-04.png)
 
 - For each assignment, click the ellipsis and select Delete Assignment.
 - Once all initiative assignments are deleted, go to the Definitions pane, search for the initiative definition. Once found click the ellipsis and choose Delete Policy Definition
 
-    ![alz-custom-initiative-def-search](media/alz-update-initiative-with-builtin-01.png)
+    ![alz-custom-initiative-def-search](https://github.com/Azure/ALZ-Bicep/wiki/media/alz-update-initiative-with-builtin-01.png)
 
 - Follow the steps in [Manually synchronize your local repo with ALZ-Bicep](#manually-synchronize-your-local-repo-with-alz-bicep) to synchronize policy updates from the ALZ-Bicep repository to your local repo.
 
