@@ -31,7 +31,7 @@ We have created a short 3-part series of video on the Azure Enablement Show that
 
 ## High Level Deployment Flow
 
-![High Level Deployment Flow](media/high-level-deployment-flow.png)
+![High Level Deployment Flow](https://github.com/Azure/ALZ-Bicep/wiki/media/high-level-deployment-flow.png)
 
 <sup>*</sup>To use with the network topology of your choice. See [network topology deployment instructions below](#network-topology-deployment).
 
