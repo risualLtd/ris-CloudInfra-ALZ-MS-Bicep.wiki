@@ -1,5 +1,5 @@
 <!-- markdownlint-disable -->
-## Azure Landing Zones Bicep Repo - Wiki
+## PDS Azure Landing Zones Bicep Repo - Wiki
 <!-- markdownlint-restore -->
 
 ![](https://github.com/Azure/ALZ-Bicep/wiki/media/bicep-logo.png)
