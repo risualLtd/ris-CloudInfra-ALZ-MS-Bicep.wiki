@@ -35,7 +35,7 @@ Artefacts like policies etc. are pulled down from the [`Azure/Enterprise-Scale` 
 
 The diagram below shows the future architecture of the Azure Landing Zone solution.
 
-![](https://github.com/risualLtd/ris-CloudInfra-ALZ-MS-Bicep/blob/main/docs/wiki/media/enterprise-scale-architecture.jpg)
+![](https://github.com/risualLtd/ris-CloudInfra-ALZ-MS-Bicep/blob/main/docs/wiki/media/enterprise-scale-architecture.png)
 
 In the Microsoft Cloud Adoption Framework for Azure - Enterprise-scale landing zone architecture, several key components are involved, including management groups, subscriptions, resource groups, and resources. Let's look at each of these components:
 * Management Groups: Management groups provide a hierarchical structure to organize and manage Azure resources effectively. They act as containers for subscriptions and enable centralized governance across multiple subscriptions. Management groups allow you to apply policies, access controls, and RBAC (Role-Based Access Control) permissions consistently across the hierarchy. They provide a way to logically group subscriptions based on business units, environments, or other organizational criteria.
