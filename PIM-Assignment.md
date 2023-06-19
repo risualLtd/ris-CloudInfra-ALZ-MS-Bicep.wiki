@@ -53,3 +53,5 @@ The yaml pipeline uses a matrix (management subscription example below) to loop 
 
 ## YAML Stages
 The yaml pipeline has been broken up into stages to help with deployment and re-deployments. Each subscription and resource group assignment has it's own stage. When you run the pipeline you can choose which stages you want to run. If for example you've added an additional PIM assignment to the yaml pipeline you can choose to just run the new stage.
+
+![YAML Stages](https://github.com/risualLtd/ris-CloudInfra-ALZ-MS-Bicep/blob/main/docs/wiki/media/pim-yaml-stages.png)
