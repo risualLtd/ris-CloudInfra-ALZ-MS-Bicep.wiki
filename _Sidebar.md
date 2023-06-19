@@ -20,6 +20,7 @@
   * [Deploy with Azure CLI](https://github.com/risualLtd/ris-CloudInfra-ALZ-MS-Bicep/wiki/Deploy-with-Azure-CLI)
   * [Deploy with Azure PowerShell](https://github.com/risualLtd/ris-CloudInfra-ALZ-MS-Bicep/wiki/Deploy-with-Azure-PowerShell)
   * [Policy remediation](https://github.com/risualLtd/ris-CloudInfra-ALZ-MS-Bicep/wiki/Policy-remediation)
+* [How Does PDS ALZ-Bicep Implement Azure Monitor?](https://github.com/risualLtd/ris-CloudInfra-ALZ-NEP/tree/main/infra-as-code/bicep/modules/monitor)
 * [PIM Assignments](https://github.com/risualLtd/ris-CloudInfra-ALZ-MS-Bicep/wiki/PIM-Assignment)
 * [Contributing](https://github.com/risualLtd/ris-CloudInfra-ALZ-MS-Bicep/wiki/Contributing)
 * [Telemetry Tracking Using Customer Usage Attribution (PID)](https://github.com/risualLtd/ris-CloudInfra-ALZ-MS-Bicep/wiki/CustomerUsage)
