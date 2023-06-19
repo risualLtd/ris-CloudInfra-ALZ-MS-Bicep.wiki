@@ -17,6 +17,7 @@
   * [Introduction to deploying ALZ Monitor](https://github.com/risualLtd/ris-CloudInfra-ALZ-MS-Bicep/wiki/Introduction-to-deploying-ALZ-Monitor)
   * [Customize Policy Assignment](https://github.com/risualLtd/ris-CloudInfra-ALZ-MS-Bicep/wiki/Customize-Policy-Assignment)
   * [Deploy with GitHub Actions](https://github.com/risualLtd/ris-CloudInfra-ALZ-MS-Bicep/wiki/Deploy-with-GitHub-Actions)
+  * [Deploy with Azure CLI](https://github.com/risualLtd/ris-CloudInfra-ALZ-MS-Bicep/wiki/Deploy-with-Azure-CLI)
 * [Contributing](https://github.com/risualLtd/ris-CloudInfra-ALZ-MS-Bicep/wiki/Contributing)
 * [Telemetry Tracking Using Customer Usage Attribution (PID)](https://github.com/risualLtd/ris-CloudInfra-ALZ-MS-Bicep/wiki/CustomerUsage)
 * [Azure Container Registry Deployment - Private Bicep Registry](https://github.com/risualLtd/ris-CloudInfra-ALZ-MS-Bicep/wiki/ACRDeployment)
