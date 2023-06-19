@@ -6,9 +6,9 @@
 
 Welcome to the wiki of the PDS Azure Landing Zones Bicep repo. This repo contains the Azure Landing Zone Bicep modules that help you create and implement the [Azure Landing Zone Conceptual Architecture](https://learn.microsoft.com/azure/cloud-adoption-framework/ready/landing-zone/#azure-landing-zone-conceptual-architecture) for Police Forces and Fire Services as approved by the PDS in a modular approach.
 
-Artefacts like policies etc. are pulled down from the [`Azure/Enterprise-Scale` repo](https://github.com/Azure/Enterprise-Scale) to ensure the choice of tooling to implement the architecture, produce the same outputs.
+Artefacts like policies and monitoring have been pulled down from the [`Azure/Enterprise-Scale` repo](https://github.com/Azure/Enterprise-Scale) and ['Azure/Monitor' rep](https://github.com/Azure/alz-monitor) to ensure the latest Microsoft recommended policies have been used.
 
-> Have you seen our page in the Azure Architecture Center here: [Azure landing zones - Bicep modules design considerations][aac_article]
+> Have you seen Microsoft's latest page in the Azure Architecture Center here: [Azure landing zones - Bicep modules design considerations][aac_article]
 
 ## Navigation
 
