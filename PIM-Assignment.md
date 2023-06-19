@@ -11,7 +11,7 @@ Azure AD groups are created and assigned built-in roles of Reader, Owner, Contri
 ## Resource Groups
 Reader, Owner, and Contributor groups are created at the resource group level to allow granular permissions to be applied as needed at the variety of different levels.
 
-## deployPIM.yml
+## YAML Variables
 The [PIM YAML deployment](https://github.com/risualLtd/ris-CloudInfra-ALZ-NEP/blob/main/deployPIM.yml) has the below variables for the resource group assignment that will need to be updated:
 *   MgmtDiagstoreResourceGroupName
 *   IdeDiagResourceGroupName
@@ -31,7 +31,7 @@ The [PIM YAML deployment](https://github.com/risualLtd/ris-CloudInfra-ALZ-NEP/bl
 *   PlzNetworkingResourceGroupName
 *   PlzDiagstoreResourceGroupName
 
-## Matrix
+## YAML Matrix
 The yaml pipeline uses a matrix (management subscription example below) to loop through the subscription and resource group deployments to do multiple assignments on the same subscription or resource group. The example below loops through the owners, contributors, readers, and user access administrators roles and requires a lot less code.
 
 ```yaml
@@ -50,3 +50,6 @@ The yaml pipeline uses a matrix (management subscription example below) to loop 
           roleDefinitionId: '18d7d88d-d35e-4fb5-a5c3-7773c20a72d9'
           groupName: 'rbac_sub_mgmt_uaa'
 ```
+
+## YAML Stages
+The yaml pipeline has been broken up into stages to help with deployment and re-deployments. Each subscription and resource group assignment has it's own stage. When you run the pipeline you can choose which stages you want to run. If for example you've added an additional PIM assignment to the yaml pipeline you can choose to just run the new stage.
