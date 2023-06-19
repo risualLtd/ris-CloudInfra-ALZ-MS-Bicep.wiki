@@ -20,7 +20,7 @@ Metric alerts are deployed with resources (in the same resource group) and platf
 
 As an example in the context of ALZ, see below for a graphic representation of the flow.
 
-![ALZ alerting](../raw/main/media/monitoringandalerting.2.png)
+![ALZ alerting](https://github.com/Azure/alz-monitor/raw/main/media/monitoringandalerting.2.png)
 
 
 ### ALZ Approach
