@@ -30,3 +30,23 @@ The [PIM YAML deployment](https://github.com/risualLtd/ris-CloudInfra-ALZ-NEP/bl
 *   PlzMonitoringResourceGroupName
 *   PlzNetworkingResourceGroupName
 *   PlzDiagstoreResourceGroupName
+
+## Matrix
+The yaml pipeline uses a matrix (management subscription example below) to loop through the subscription and resource group deployments to do multiple assignments on the same subscription or resource group. The example below loops through the owners, contributors, readers, and user access administrators roles and requires a lot less code.
+
+```yaml
+  strategy:
+      matrix:
+        'Owners':
+          roleDefinitionId: '8e3af657-a8ff-443c-a75c-2fe8c4bcb635'
+          groupName: 'rbac_sub_mgmt_ownr'
+        'Contributors':
+          roleDefinitionId: 'b24988ac-6180-42a0-ab88-20f7382dd24c'
+          groupName: 'rbac_sub_mgmt_cont'
+        'Readers':
+          roleDefinitionId: 'acdd72a7-3385-48ef-bd42-f606fba81ae7'
+          groupName: 'rbac_sub_mgmt_read'
+        'UserAccessAdmin':
+          roleDefinitionId: '18d7d88d-d35e-4fb5-a5c3-7773c20a72d9'
+          groupName: 'rbac_sub_mgmt_uaa'
+```
