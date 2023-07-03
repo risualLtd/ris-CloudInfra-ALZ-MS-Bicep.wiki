@@ -8,6 +8,7 @@
 * [Consumer Guide](https://github.com/risualLtd/ris-CloudInfra-ALZ-MS-Bicep/wiki/ConsumerGuide)
   * [Accelerator](https://github.com/risualLtd/ris-CloudInfra-ALZ-MS-Bicep/wiki/Accelerator)
 * [How Does ALZ-Bicep Implement Azure Policies?](https://github.com/risualLtd/ris-CloudInfra-ALZ-MS-Bicep/wiki/PolicyDeepDive)
+  * [ALZ Policies](https://github.com/risualLtd/ris-CloudInfra-ALZ-MS-Bicep/wiki/ALZ-Policies)
   * [Adding Custom Azure Policy Definitions](https://github.com/risualLtd/ris-CloudInfra-ALZ-MS-Bicep/wiki/AddingPolicyDefs)
   * [Assigning Azure Policies](https://github.com/risualLtd/ris-CloudInfra-ALZ-MS-Bicep/wiki/AssigningPolicies)
 * [How Does ALZ-Bicep Implement Azure Monitor?](https://github.com/risualLtd/ris-CloudInfra-ALZ-MS-Bicep/wiki/AzureMonitor)
