@@ -26,19 +26,19 @@ On either the [Policy](https://www.azadvertizer.net/azpolicyadvertizer_all.html#
 
 AzAdvertizer also updates once per day!
 
-![AzAdvertizer ALZ Integration Slide](./media/alzPolicyAzAdvertizer.png)
+![AzAdvertizer ALZ Integration Slide](https://github.com/Azure/Enterprise-Scale/wiki//media/alzPolicyAzAdvertizer.png)
 
 ## What policy definitions are assigned within the Azure landing zones (Custom & Built-in)?
 
 As part of a default deployment configuration, policy and policy set definitions are deployed at multiple levels within the Azure landing zone Management Group hierarchy as depicted within the below diagram.
 
-![image](./media/MgmtGroups_Policies_v0.1.svg)
+![image](https://github.com/Azure/Enterprise-Scale/wiki/media/MgmtGroups_Policies_v0.1.svg)
 
 The subsequent sections will provide a summary of policy sets and policy set definitions applied at each level of the Management Group hierarchy.
 
 > **NOTE**: Although the below sections will define which policy definitions/sets are applied at specific scopes, please remember that policy will inherit within your management group hierarchy.
 
-> <a href=./media/ALZ%20Policy%20Assignments%20v2.xlsx><img src=./media/ef73.jpg width=64 height=64 align=center></a> For convenience, an Excel version of the below information is available [here](./media/ALZ%20Policy%20Assignments%20v2.xlsx) or click the icon (last updated April 2023).
+> <a href=https://github.com/risualLtd/ris-CloudInfra-ALZ-MS-Bicep/wiki/ALZ-Policies/media/ALZ%20Policy%20Assignments%20v2.xlsx/media/ALZ%20Policy%20Assignments%20v2.xlsx><img src=https://github.com/Azure/Enterprise-Scale/wiki//media/ef73.jpg width=64 height=64 align=center></a> For convenience, an Excel version of the below information is available [here](https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2Fwiki%2FAzure%2FEnterprise-Scale%2Fmedia%2FALZ%2520Policy%2520Assignments%2520v2.xlsx&wdOrigin=BROWSELINK) or click the icon (last updated April 2023).
 
 ### Intermediate Root
 
@@ -49,7 +49,7 @@ This management group is a parent to all the other management groups created wit
 <tr></tr>
 <tr><td>
   
-![image](./media/IntRoot_v0.1.jpg)
+![image](https://github.com/Azure/Enterprise-Scale/wiki/media/IntRoot_v0.1.jpg)
   
 </td><td>
   
@@ -85,7 +85,7 @@ This management group contains all the platform child management groups, like ma
 <tr></tr>
 <tr><td>
   
-![image](./media/Platform_v0.1.jpg)
+![image](https://github.com/Azure/Enterprise-Scale/wiki/media/Platform_v0.1.jpg)
   
 </td><td>
   
@@ -104,7 +104,7 @@ This management group contains a dedicated subscription for connectivity. This s
 <tr></tr>
 <tr><td>
   
-![image](./media/Connectivity_v0.1.jpg)
+![image](https://github.com/Azure/Enterprise-Scale/wiki/media/Connectivity_v0.1.jpg)
   
 </td><td>
   
@@ -129,7 +129,7 @@ This management group contains a dedicated subscription for management, monitori
 <tr></tr>
 <tr><td>
   
-![image](./media/Management_v0.1.jpg)
+![image](https://github.com/Azure/Enterprise-Scale/wiki/media/Management_v0.1.jpg)
   
 </td><td>
   
@@ -154,7 +154,7 @@ This management group contains a dedicated subscription for identity. This subsc
 <tr></tr>
 <tr><td>
   
-![image](./media/Identity_v0.1.jpg)
+![image](https://github.com/Azure/Enterprise-Scale/wiki/media/Identity_v0.1.jpg)
   
 </td><td>
   
@@ -182,7 +182,7 @@ This is the parent management group for all the landing zone child management gr
 <tr></tr>
 <tr><td>
 
-![image](./media/LandingZone_v0.1.jpg)
+![image](https://github.com/Azure/Enterprise-Scale/wiki/media/LandingZone_v0.1.jpg)
 
 </td><td>
   
@@ -223,7 +223,7 @@ This management group is for corporate landing zones. This group is for workload
 <tr></tr>
 <tr><td>
 
-![image](./media/Corp_v0.1.jpg)
+![image](https://github.com/Azure/Enterprise-Scale/wiki/media/Corp_v0.1.jpg)
 
 </td><td>
   
@@ -252,7 +252,7 @@ This management group is for online landing zones. This group is for workloads t
 <tr></tr>
 <tr><td>
 
-![image](./media/Online_v0.1.jpg)
+![image](https://github.com/Azure/Enterprise-Scale/wiki/media/Online_v0.1.jpg)
 
 </td><td>
   
@@ -271,7 +271,7 @@ This management group is for landing zones that are being cancelled. Cancelled l
 <tr></tr>
 <tr><td>
 
-![image](./media/Decom_v0.1.svg)
+![image](https://github.com/Azure/Enterprise-Scale/wiki/media/Decom_v0.1.svg)
 
 </td><td>
   
@@ -294,7 +294,7 @@ This management group is for subscriptions that will only be used for testing an
 <tr></tr>
 <tr><td>
 
-![image](./media/Sandbox_v0.1.svg)
+![image](https://github.com/Azure/Enterprise-Scale/wiki/media/Sandbox_v0.1.svg)
 
 </td><td>
   
